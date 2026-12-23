@@ -1,0 +1,8 @@
+{
+  "ext.name": "iOS 27 Liquid Glass Theme",
+  "ext.description": "iOS 27 inspired Liquid Glass theme pack with Light and Dark optical frosted translucency, specular rim highlights, and crisp WCAG AA legibility.",
+  "theme.light.label": "iOS 27 Liquid Glass · Light",
+  "theme.light.desc": "Crystalline frosted light surfaces with luminous top-edge specular highlights and Apple System Blue.",
+  "theme.dark.label": "iOS 27 Liquid Glass · Dark",
+  "theme.dark.desc": "Smoked obsidian translucent surfaces over twilight optical refraction with high-contrast legibility."
+}

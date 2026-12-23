@@ -1,0 +1,8 @@
+{
+  "ext.name": "iOS 27 拟态玻璃主题",
+  "ext.description": "仿照 iOS 27 Liquid Glass 设计的光学拟态玻璃主题包，提供浅色与深色两套半透明磨砂高光主题。",
+  "theme.light.label": "iOS 27 拟态玻璃 · 浅色",
+  "theme.light.desc": "通透冰晶磨砂玻璃质感、柔和高光边缘与 Apple 系统蓝强调色。",
+  "theme.dark.label": "iOS 27 拟态玻璃 · 深色",
+  "theme.dark.desc": "深邃烟熏玻璃层次、微光折射背景与高对比度夜色字体。"
+}

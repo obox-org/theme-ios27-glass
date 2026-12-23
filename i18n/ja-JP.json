@@ -1,0 +1,8 @@
+{
+  "ext.name": "iOS 27 リキッドグラス・テーマ",
+  "ext.description": "iOS 27 の Liquid Glass にインスパイアされた光学すりガラス調テーマ（ライト＆ダーク両対応）。",
+  "theme.light.label": "iOS 27 リキッドグラス · ライト",
+  "theme.light.desc": "透明感のあるすりガラスと柔らかなハイライトを備えたライトテーマ。",
+  "theme.dark.label": "iOS 27 リキッドグラス · ダーク",
+  "theme.dark.desc": "深みのあるスモークガラスと高い視認性を両立したダークテーマ。"
+}
